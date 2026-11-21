@@ -77,10 +77,10 @@ None of the constructions tested supplies a viable mechanism for the smallness o
   tree-like regime shared by all three graphs at that radius --- leaving no pre-saturation window
   from which any exponent could be measured.
 
-A matrix-level redundancy law of the form $\beta_{\mathrm{eff}}=1/(1/2+\alpha)$ is not supported by
+A matrix-level redundancy mechanism bounding $\beta_{\mathrm{eff}}$ by $1/(1/2+\alpha)$ is not supported by
 the constructions examined here: no construction examined supplies the regime in which it could be
-measured, and it shares its functional form with an expander-derived capacity-to-rate conversion
-law that the companion *Span-Growth Note* proves has no native carrier when applied to a different
+measured, and it shares its functional form with an expander-side capacity-to-rate conversion
+relation that the companion *Span-Growth Note* proves has no native carrier when applied to a different
 admissibility substrate (the Heisenberg measurement graph).
 
 # Structural Role of O5

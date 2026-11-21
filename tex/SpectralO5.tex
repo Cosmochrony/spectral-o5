@@ -81,7 +81,7 @@
     \small Independent Researcher; \texttt{jerome.beau@cosmochrony.org}%
   }
 
-  \date{March 2026}
+  \date{March 2026\\Version 2.1}
 
   \maketitle
 
@@ -125,10 +125,10 @@
     graph-distance shells for every tested $q\in\{13,17,29\}$, leaving no pre-saturation window from
     which to extract an exponent.
     None of these constructions yields a viable mechanism for $\betastar$.
-    A matrix-level redundancy law of the form $\betaeff=1/(1/2+\alpha)$ is not supported by the
-    constructions examined here: no construction here supplies a regime in which $\alpha$ could even
-    be measured, and its functional form coincides with a conversion law the companion Span-Growth
-    Note proves does not transfer natively to a different admissibility substrate.
+    A matrix-level redundancy mechanism bounding $\betaeff$ by $1/(1/2+\alpha)$ is not supported by
+    the constructions examined here: no construction here supplies a regime in which $\alpha$ could
+    even be measured, and its functional form coincides with a conversion relation the companion
+    Span-Growth Note proves does not transfer natively to a different admissibility substrate.
     O5's contribution is an obstruction result: finite character-trace encodings of the vertex
     boundary cannot supply the rich, mode-resolved novelty a viable mechanism would need; the genuine
     eigenvalue-level frontier remains unconstructed, left open for a future paper.
@@ -233,8 +233,9 @@
       \textbf{Not supported by the constructions examined (Section~\ref{subsec:structural-implications}).}
       A matrix-level redundancy law linking a transitional-frontier decay rate to $\betaeff$ is not
       supported here: no construction examined supplies the pre-saturation regime such a law would
-      need to be measured, and its functional form coincides with an expander-derived conversion
-      law shown elsewhere in the corpus not to transfer natively to a different admissibility
+      need to be measured, and its functional form coincides with an expander-side conversion
+      relation, of which O6 derives only an upper bound, shown elsewhere in the corpus not to
+      transfer natively to a different admissibility
       substrate (Remark~\ref{rem:conjecture-withdrawn}).
 
     \subsection{Organisation}
@@ -791,17 +792,19 @@ fit requires.
           \qquad
           \frac{dp}{dn} \lesssim \rtildeB \cdot \sqrt{p(n)},
         \]
-        so that a power-law ansatz $\rtildeB \sim p(n)^{-\alpha}$ integrates to
-        $\betaeff = 1/(1/2+\alpha)$, with the window $\betastar \in (0.09,0.13)$ requiring
-        $\alpha \approx 9.5$.
+        so that a power-law ansatz $\rtildeB \sim p(n)^{-\alpha}$ integrates only to the upper bound
+        $\betaeff \le 1/(1/2+\alpha)$; O6~\cite{Beau2026a10} derives this bound, under an explicit
+        effective growth hypothesis, and no equality.
+        The window $\betastar \in (0.09,0.13)$ is then possible only if
+        $\alpha < 1/0.09 - 1/2 \approx 10.61$, and no lower bound on $\alpha$ follows.
         This is not supported by the constructions examined here, for two independent reasons.
         First, none of the transition-based constructions examined here --- character-based,
         fixed-dimensional matrix, or Steinberg --- supplies a pre-saturation regime wide enough to
-        even measure a decay exponent $\alpha$, let alone one near $9.5$
+        even measure a decay exponent $\alpha$, let alone one in the range the bound allows
         (Remarks~\ref{rem:numerical-B} and~\ref{rem:matrix-B}); the premise has no surviving
         candidate substrate in the present corpus.
-        Second, the relation $\betaeff = 1/(1/2+\alpha)$ is exactly the functional form of the
-        expander-derived capacity-to-rate conversion law that the companion Span-Growth
+        Second, the bound $1/(1/2+\alpha)$ has exactly the functional form of the
+        expander-side capacity-to-rate conversion relation that the companion Span-Growth
         Note~\cite{Beau2026sgn} proves has no native carrier when applied to a different
         admissibility substrate (the Heisenberg measurement graph), for the corpus-defined closure,
         frontier, pair observable, and exponent coordinates it audits.
