@@ -4,5 +4,5 @@
   "main_tex": "tex/SpectralO5.tex",
   "zenodo_id": 19120328,
   "doi": "10.5281/zenodo.19120328",
-  "notes": "Version 2.1. Remark 2.16 states the redundancy relation as the upper bound β_eff ≤ 1/(1/2 + α) that O6 derives under an explicit hypothesis, so the window requires only α < 10.611; the value α ≈ 9.5 is withdrawn. The expander-side conversion is called a relation of which O6 derives only an upper bound. No result of the paper is changed."
+  "notes": "Version 2.2. Non-injectivity is said to motivate bounded projective capacity only together with finite local distinguishability, as in the Born-Infeld paper's motivation of the capacity axiom [A-cap]. No result is changed."
 }
